@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "eloquia": { "type": "http", "url": "https://mcp.eloquia.ai/mcp" }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "eloquia",
+  "displayName": "Eloquia",
+  "version": "0.3.3",
+  "description": "Answer business questions from your Eloquia sessions, with every point traced to its source",
+  "author": {
+    "name": "Eloquia",
+    "url": "https://eloquia.ai"
+  },
+  "homepage": "https://eloquia.ai",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.eloquia.ai/privacy.pdf",
+  "repository": "https://github.com/eloquia-ai/eloquia-plugins"
+}

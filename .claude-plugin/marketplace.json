@@ -1,0 +1,12 @@
+{
+  "name": "eloquia-plugins",
+  "description": "Claude plugins from Eloquia",
+  "owner": { "name": "Eloquia", "url": "https://eloquia.ai" },
+  "plugins": [
+    {
+      "name": "eloquia",
+      "source": "./plugins/eloquia",
+      "description": "Answer business questions from your Eloquia sessions, with every point traced to its source"
+    }
+  ]
+}

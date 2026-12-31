@@ -1,0 +1,19 @@
+# Tools live on https://mcp.eloquia.ai/mcp. Add a tool only after it is deployed.
+create_definition
+create_session
+disconnect
+get_coverage
+get_evidence
+get_run
+get_session
+get_session_transcript
+list_accounts
+list_conversation_pattern_definitions
+list_session_tags
+list_sessions
+list_speakers
+list_speech_act_definitions
+prepare_definition
+run_definitions
+test_definition
+whoami
